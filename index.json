@@ -1,4 +1,41 @@
 {
   "version": 1,
-  "extensions": []
+  "extensions": [
+    {
+      "id": "night-rose",
+      "name": "وردة ليلية",
+      "version": "1.0.0",
+      "type": "cro",
+      "description": "أسود عميق بلمسة وردية، على هوية القطة والوردة.",
+      "author": "",
+      "packageUrl": "https://drive.google.com/uc?export=download&id=1BUywQxmh3KZr9ZloTNzc24sew4GYmWOV",
+      "sha256": "8dbc752d762058ba9352bd8de166ae09cf315fc7eca8037ee57feb16678fb0d9",
+      "sizeBytes": 496,
+      "permissions": []
+    },
+    {
+      "id": "lavender-morning",
+      "name": "لافندر صباحي",
+      "version": "1.0.0",
+      "type": "cro",
+      "description": "لافندر فاتح ناعم بمفاتيح بيضاء وحبر بنفسجي غامق.",
+      "author": "",
+      "packageUrl": "https://drive.google.com/uc?export=download&id=1583qogy_-HGTrGoK_0_48u8d_BEb8-tE",
+      "sha256": "f90c1fa7c8b7c66b366c33ec4728059777cddda3d15c443180c8c69fa60f4e2c",
+      "sizeBytes": 509,
+      "permissions": []
+    },
+    {
+      "id": "mint-soda",
+      "name": "نعناع منعش",
+      "version": "1.0.0",
+      "type": "cro",
+      "description": "نعناع فاتح منتعش بلمسة فيروزية، خفيف على العين نهارًا.",
+      "author": "",
+      "packageUrl": "https://drive.google.com/uc?export=download&id=1gftWj6D5TlpXczz8b12jwmUO3g0TQyUc",
+      "sha256": "8a7f93072ed94bc6f8e10865cb35677c6330a863556ce8c7541b04d2a98c7b8a",
+      "sizeBytes": 513,
+      "permissions": []
+    }
+  ]
 }
